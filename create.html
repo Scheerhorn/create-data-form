@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Create Dispensary Data</title>
+</head>
+
+<body>
+
+    <h1>Create Dispensary</h1>
+
+    <!-- ================== DISPENSARY INFO ================== -->
+    <section>
+    <h2>Dispensary Information</h2>
+
+    <input id="disp_name" placeholder="Dispensary Name" required />
+    <input id="disp_address" placeholder="Address" required />
+    <input id="disp_city" placeholder="City" required />
+    <input id="disp_state" placeholder="State (2 letters)" maxlength="2" required />
+
+    <input id="disp_lat" placeholder="Latitude" type="number" step="any" required />
+    <input id="disp_long" placeholder="Longitude" type="number" step="any" required />
+
+    <select id="disp_region" required>
+        <option value="">Select A Region</option>
+        <option value="southhaven">Southaven</option>
+        <option value="delta">Delta</option>
+        <option value="oxford">Oxford</option>
+        <option value="tupelo">Tupelo</option>
+        <option value="starkville">Starkville</option>
+        <option value="vicksburg">Vicksburg</option>
+        <option value="jackson">Jackson</option>
+        <option value="meridian">Meridian</option>
+        <option value="natchez">Natchez</option>
+        <option value="hattiesburg">Hattiesburg</option>
+        <option value="biloxi">Biloxi</option>
+    </select>
+    </section>
+
+    <!-- ================== ACCORDION SECTIONS ================== -->
+
+    <details>
+    <summary><strong>Add Daily Deals</strong></summary>
+    <div id="dailyDealsSection"></div>
+    </details>
+
+    <details>
+    <summary><strong>Add Hours</strong></summary>
+    <div id="hoursSection"></div>
+    </details>
+
+    <details>
+    <summary><strong>Add Specials</strong></summary>
+    <div id="specialsSection"></div>
+    </details>
+
+    <!-- ================== SUBMIT ================== -->
+    <button id="submitBtn">Submit Dispensary + Data</button>
+    <p id="status"></p>
+
+    <script type="module" src="app.js"></script>
+</body>
+</html>
